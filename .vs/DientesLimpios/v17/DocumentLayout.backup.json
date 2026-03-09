@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B017FD7-5B10-4FD5-B8D3-84E786B8673B}|DientesLimpios.Pruebas\\DientesLimpios.Pruebas.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.pruebas\\aplicacion\\utilidades\\mediador\\mediadorsimpletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B017FD7-5B10-4FD5-B8D3-84E786B8673B}|DientesLimpios.Pruebas\\DientesLimpios.Pruebas.csproj|solutionrelative:dienteslimpios.pruebas\\aplicacion\\utilidades\\mediador\\mediadorsimpletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\utilidades\\mediador\\mediadorsimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\utilidades\\mediador\\mediadorsimple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\casosdeuso\\consultorios\\comandos\\crearconsultorio\\casodeusocrearconsultorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\casosdeuso\\consultorios\\comandos\\crearconsultorio\\casodeusocrearconsultorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\utilidades\\mediador\\irequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\utilidades\\mediador\\irequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\utilidades\\mediador\\irequesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\utilidades\\mediador\\irequesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\casosdeuso\\consultorios\\comandos\\crearconsultorio\\comandocrearconsultorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\casosdeuso\\consultorios\\comandos\\crearconsultorio\\comandocrearconsultorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\utilidades\\mediador\\imediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\utilidades\\mediador\\imediator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\contratos\\repositorios\\irepositorioconsultorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\contratos\\repositorios\\irepositorioconsultorios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.aplicacion\\contratos\\repositorios\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D863E624-8827-4A98-AFA0-68ED393FE4E6}|DientesLimpios.Aplicacion\\DientesLimpios.Aplicacion.csproj|solutionrelative:dienteslimpios.aplicacion\\contratos\\repositorios\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55285B7B-1325-4A2E-9B87-41F0DDF0A595}|DientesLimpios.API\\DientesLimpios.API.csproj|e:\\aspnet\\arquitectura limpia\\dienteslimpios\\dienteslimpios.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{55285B7B-1325-4A2E-9B87-41F0DDF0A595}|DientesLimpios.API\\DientesLimpios.API.csproj|solutionrelative:dienteslimpios.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 248,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MediadorSimpleTests.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Pruebas\\Aplicacion\\Utilidades\\Mediador\\MediadorSimpleTests.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Pruebas\\Aplicacion\\Utilidades\\Mediador\\MediadorSimpleTests.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Pruebas\\Aplicacion\\Utilidades\\Mediador\\MediadorSimpleTests.cs",
+              "RelativeToolTip": "DientesLimpios.Pruebas\\Aplicacion\\Utilidades\\Mediador\\MediadorSimpleTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T00:08:13.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MediadorSimple.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\MediadorSimple.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\MediadorSimple.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\MediadorSimple.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\MediadorSimple.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:56:18.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRequestHandler.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequestHandler.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequestHandler.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequestHandler.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequestHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:47:43.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMediator.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IMediator.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IMediator.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IMediator.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IMediator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:45:27.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRequest.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequest.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequest.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequest.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Utilidades\\Mediador\\IRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T23:42:53.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepositorioConsultorios.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorioConsultorios.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorioConsultorios.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorioConsultorios.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorioConsultorios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:33:23.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorio.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorio.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\Contratos\\Repositorios\\IRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:33:04.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CasoDeUsoCrearConsultorio.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\CasoDeUsoCrearConsultorio.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\CasoDeUsoCrearConsultorio.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\CasoDeUsoCrearConsultorio.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\CasoDeUsoCrearConsultorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:30:05.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComandoCrearConsultorio.cs",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\ComandoCrearConsultorio.cs",
+              "RelativeDocumentMoniker": "DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\ComandoCrearConsultorio.cs",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\ComandoCrearConsultorio.cs",
+              "RelativeToolTip": "DientesLimpios.Aplicacion\\CasosDeUso\\Consultorios\\Comandos\\CrearConsultorio\\ComandoCrearConsultorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:29:45.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "DientesLimpios.API\\appsettings.Development.json",
+              "ToolTip": "E:\\AspNet\\Arquitectura Limpia\\DientesLimpios\\DientesLimpios.API\\appsettings.Development.json",
+              "RelativeToolTip": "DientesLimpios.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T01:43:09.284Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

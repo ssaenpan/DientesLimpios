@@ -1,0 +1,17 @@
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpiosPersistencia.deps.json
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpiosPersistencia.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpiosPersistencia.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpios. Dominio.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpios.Aplicacion.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpios.Aplicacion.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\bin\Debug\net8.0\DientesLimpios. Dominio.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.csproj.AssemblyReference.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.GeneratedMSBuildEditorConfig.editorconfig
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.AssemblyInfoInputs.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.AssemblyInfo.cs
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.csproj.CoreCompileInputs.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesL.03884FCA.Up2Date
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\refint\DientesLimpiosPersistencia.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\DientesLimpiosPersistencia.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpiosPersistencia\obj\Debug\net8.0\ref\DientesLimpiosPersistencia.dll

@@ -1,0 +1,15 @@
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.csproj.AssemblyReference.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.GeneratedMSBuildEditorConfig.editorconfig
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.AssemblyInfoInputs.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.AssemblyInfo.cs
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.csproj.CoreCompileInputs.cache
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\bin\Debug\net8.0\DientesLimpios.Aplicacion.deps.json
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\bin\Debug\net8.0\DientesLimpios.Aplicacion.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\bin\Debug\net8.0\DientesLimpios.Aplicacion.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\bin\Debug\net8.0\DientesLimpios. Dominio.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\bin\Debug\net8.0\DientesLimpios. Dominio.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesL.6444730B.Up2Date
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\refint\DientesLimpios.Aplicacion.dll
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\DientesLimpios.Aplicacion.pdb
+E:\AspNet\Arquitectura Limpia\DientesLimpios\DientesLimpios.Aplicacion\obj\Debug\net8.0\ref\DientesLimpios.Aplicacion.dll
